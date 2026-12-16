@@ -1,5 +1,7 @@
 const dropBtn = document.getElementById("dropDownButton");
 const dropBar = document.getElementById("dropDownMenu");
+const body = document.body;
+const overlay = document.getElementById("overlay");
 
 dropBtn.addEventListener("click", () => toggleDrop());
 
@@ -16,10 +18,14 @@ function toggleDrop() {
     dropBar.classList.remove("disappear");
     dropBar.classList.toggle("hidden");
     dropBar.classList.toggle("animate");
+    body.style.overflow = "hidden";
+    overlay.style.display = "block";
   } else {
     dropBar.classList.remove("animate");
     dropBar.classList.toggle("hidden");
     dropBar.classList.toggle("disappear");
+    body.style.overflow = "auto";
+    overlay.style.display = "none";
   }
 
   if (dropBtn.innerText == "☰") {
