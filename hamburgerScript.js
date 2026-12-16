@@ -12,7 +12,23 @@ function toggleDrop() {
   //   }
 
   //   dropBar.style.display = disp;
-  dropBar.classList.toggle("hidden");
+  if (dropBar.classList.contains("hidden")) {
+    dropBar.classList.remove("disappear");
+    dropBar.classList.toggle("hidden");
+    dropBar.classList.toggle("animate");
+  } else {
+    dropBar.classList.remove("animate");
+    dropBar.classList.toggle("hidden");
+    dropBar.classList.toggle("disappear");
+  }
+
+  if (dropBtn.innerText == "☰") {
+    dropBtn.innerText = "X";
+    dropBtn.style.fontSize = "xx-large";
+  } else {
+    dropBtn.innerText = "☰";
+    dropBtn.style.fontSize = "x-large";
+  }
 }
 
 // don't rightly know why, but this makes it work better...

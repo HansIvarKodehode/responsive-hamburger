@@ -3,10 +3,6 @@
   padding: 0;
 }
 
-.hidden {
-  display: none;
-}
-
 .topBar {
   background-color: hsl(57, 100%, 91%);
   min-height: 5rem;
@@ -30,15 +26,42 @@
   box-shadow: 5px 5px 5px lightsteelblue;
   transition-duration: 0.2s;
 }
+li {
+  margin: 8px;
+  list-style: none;
+}
+
 #dropDownMenu {
   background-color: antiquewhite;
   max-width: fit-content;
   padding: 5px 5px 5px 12px;
   position: absolute;
-  display: none;
+  /* display: none; */
   box-shadow: 8px 8px 5px lightsteelblue;
 }
-li {
-  margin: 8px;
-  list-style: none;
+.hidden {
+  /* display: none; */
+  left: -100px;
+}
+.animate {
+  animation: appear 2s;
+}
+.disappear {
+  animation: disappear 1s;
+}
+@keyframes appear {
+  from {
+    left: -100px;
+  }
+  to {
+    left: 0;
+  }
+}
+@keyframes disappear {
+  from {
+    left: 0px;
+  }
+  to {
+    left: -100px;
+  }
 }
