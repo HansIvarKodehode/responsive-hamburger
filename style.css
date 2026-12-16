@@ -30,7 +30,8 @@ body {
 
 img {
   /* height: 20vh; */
-  width: 20vw;
+  max-width: 20vw;
+  max-height: 20vh;
 }
 
 #dropDownButton {
