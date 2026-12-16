@@ -38,6 +38,7 @@ function toggleDrop() {
     body.style.overflowY = "scroll";
     // overlay.style.display = "block";
     overlay.classList.add("showOverlay");
+    dropBtn.ariaExpanded = "true";
   } else {
     dropBtn.innerText = "☰";
     dropBtn.style.fontSize = "x-large";
@@ -47,7 +48,9 @@ function toggleDrop() {
     body.style.position = "static";
     // overlay.style.display = "none";
     overlay.classList.remove("showOverlay");
+    dropBtn.ariaExpanded = "false";
   }
+  console.log(dropBtn.ariaExpanded);
 }
 
 // don't rightly know why, but this makes it work better...
