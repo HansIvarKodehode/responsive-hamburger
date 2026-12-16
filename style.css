@@ -17,8 +17,20 @@ body {
   /* position: absolute;
   top: 0px; */
   display: flex;
+  justify-content: space-between;
   padding: 0 20px;
   /* margin-bottom: 12px; */
+}
+
+.borgar {
+  display: flex;
+  align-items: center;
+  /* font-size: 25vh; */
+}
+
+img {
+  height: 20vh;
+  /* width: 100%; */
 }
 
 #dropDownButton {
@@ -47,7 +59,7 @@ li {
   padding: 5px 5px 5px 12px;
   position: absolute;
   /* display: none; */
-  box-shadow: 8px 8px 5px lightsteelblue;
+  /* box-shadow: 8px 8px 5px lightsteelblue; */
   z-index: 2;
 }
 .hidden {
@@ -81,9 +93,6 @@ p {
   padding: 20px;
 }
 
-#overlay {
-  /* display: none; */
-}
 .showOverlay {
   display: block;
   position: fixed;
